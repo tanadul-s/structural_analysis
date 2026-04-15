@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "structural_analysis"
+version = "26.01"
+dependencies = []
+requires-python = ">= 3.12"
+authors = [{name = "Tanadul Somboonwong", email = "tanadul.sob@student.mahidol.ac.th"},]
+maintainers = [{name = "Tanadul Somboonwong", email = "tanadul.sob@student.mahidol.ac.th"},]
+description = "A Python app for FEM stuctural analysis using STRANA"
+readme = "README.md"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-xdist",
+]
+cli = [
+    "click",
+    "rich",
+]
